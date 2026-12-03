@@ -10,7 +10,7 @@ documentation = "https://docs.rs/noyalib-wasm"
 readme = "README.md"
 keywords = ["yaml", "wasm", "wasm-bindgen", "browser", "noyalib"]
 categories = ["wasm", "encoding", "parser-implementations"]
-authors = ["Sebastien Rousseau <sebastian.rousseau@gmail.com>"]
+authors = ["Sebastien Rousseau <sebastienrousseau@users.noreply.github.com>"]
 
 # ADR-0005 workspace-split — cross-repo dep, no path override.
 # Every dependency on `noyalib` MUST be an exact-match crates.io
