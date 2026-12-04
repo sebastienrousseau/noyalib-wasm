@@ -14,7 +14,7 @@ the parent `noyalib` crate at the same version, published from
 
 ## Reporting a Vulnerability
 
-Report security vulnerabilities by emailing **sebastian.rousseau@gmail.com**.
+Report security vulnerabilities through [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/noyalib-wasm/security/advisories/new).
 
 Do not open a public issue for security reports.
 
