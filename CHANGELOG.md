@@ -11,6 +11,23 @@ and versions in lockstep with the
 [`noyalib`](https://github.com/sebastienrousseau/noyalib) core crate —
 see that repository's `CHANGELOG.md` for the release-wide notes.
 
+## [Unreleased]
+
+## [v0.0.65] - 2026-12-07
+
+### Changed
+
+- The exact core pin advances to `=0.0.65`. The core now reports a
+  non-printable character in a scalar or comment at the character
+  itself, not where scanning stopped (noyalib #552), and its
+  `validate-schema` feature moves to jsonschema 0.63. The gzip module
+  budget rises to 220,250 bytes for the +140 bytes that error-path
+  change adds.
+
+### Dependencies
+
+- GitHub Actions group update (#134).
+
 ## [v0.0.64] - 2026-11-24
 
 ### Changed
