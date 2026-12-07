@@ -15,6 +15,14 @@ see that repository's `CHANGELOG.md` for the release-wide notes.
 
 ## [v0.0.65] - 2026-12-07
 
+### Security
+
+- `serde_json` 1.0.157, now the minimum in the manifest, so no
+  version affected by RUSTSEC-2026-0649 (a `RawValue` taken from a
+  `Map` skips JSON validation) or RUSTSEC-2026-0650 (stack overflow
+  parsing deeply nested input into a `Value`) can resolve. Every
+  lockfile moves from 1.0.154 or earlier.
+
 ### Changed
 
 - The exact core pin advances to `=0.0.65`. The core now reports a
