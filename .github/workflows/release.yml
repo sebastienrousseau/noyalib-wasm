@@ -40,7 +40,7 @@ jobs:
   # identity on the commit being built, and signed by a pinned key.
   # Passes without checking on a workflow_dispatch dry run.
   tag-signature:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@80c5b746889fb72a52fdf1d686e54d0016c0ecf9
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@dccbae30b622efb13c747150afa03222bbb72a44
 
   # ── Quality gate ────────────────────────────────────────────────────
   validate:
@@ -216,7 +216,7 @@ jobs:
       # in Rekor. Verifiers use `cosign verify-blob --bundle` per
       # SECURITY.md.
       - name: Install cosign
-        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: Sign release artefacts (keyless)
         env:
           COSIGN_YES: "true"
@@ -340,7 +340,7 @@ jobs:
   # the `artifacts` job produced (shared-reproducible-package.yml).
   reproducible:
     needs: artifacts
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@80c5b746889fb72a52fdf1d686e54d0016c0ecf9
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@dccbae30b622efb13c747150afa03222bbb72a44
     with:
       package-args: --all-features --allow-dirty
 

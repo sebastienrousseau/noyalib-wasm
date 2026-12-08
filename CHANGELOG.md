@@ -11,6 +11,31 @@ and versions in lockstep with the
 [`noyalib`](https://github.com/sebastienrousseau/noyalib) core crate —
 see that repository's `CHANGELOG.md` for the release-wide notes.
 
+## [Unreleased]
+
+## [v0.0.65] - 2026-12-07
+
+### Security
+
+- `serde_json` 1.0.157, now the minimum in the manifest, so no
+  version affected by RUSTSEC-2026-0649 (a `RawValue` taken from a
+  `Map` skips JSON validation) or RUSTSEC-2026-0650 (stack overflow
+  parsing deeply nested input into a `Value`) can resolve. Every
+  lockfile moves from 1.0.154 or earlier.
+
+### Changed
+
+- The exact core pin advances to `=0.0.65`. The core now reports a
+  non-printable character in a scalar or comment at the character
+  itself, not where scanning stopped (noyalib #552), and its
+  `validate-schema` feature moves to jsonschema 0.63. The gzip module
+  budget rises to 220,250 bytes for the +140 bytes that error-path
+  change adds.
+
+### Dependencies
+
+- GitHub Actions group update (#134).
+
 ## [v0.0.64] - 2026-11-24
 
 ### Changed
