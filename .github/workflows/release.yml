@@ -40,7 +40,7 @@ jobs:
   # identity on the commit being built, and signed by a pinned key.
   # Passes without checking on a workflow_dispatch dry run.
   tag-signature:
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@2b92abc0ea65c7d8fd3abbfaddf5d9e92b044ce0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-tag-signature.yml@9be7878cd3751e4e3bfdb6964d02e3767dbcd703
 
   # ── Quality gate ────────────────────────────────────────────────────
   validate:
@@ -340,7 +340,7 @@ jobs:
   # the `artifacts` job produced (shared-reproducible-package.yml).
   reproducible:
     needs: artifacts
-    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@2b92abc0ea65c7d8fd3abbfaddf5d9e92b044ce0
+    uses: sebastienrousseau/noyalib/.github/workflows/shared-reproducible-package.yml@9be7878cd3751e4e3bfdb6964d02e3767dbcd703
     with:
       package-args: --all-features --allow-dirty
 
